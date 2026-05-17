@@ -1,0 +1,14 @@
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\bin\Debug\net10.0\BankApp.exe
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\bin\Debug\net10.0\BankApp.deps.json
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\bin\Debug\net10.0\BankApp.runtimeconfig.json
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\bin\Debug\net10.0\BankApp.dll
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\bin\Debug\net10.0\BankApp.pdb
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\obj\Debug\net10.0\BankApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\obj\Debug\net10.0\BankApp.AssemblyInfoInputs.cache
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\obj\Debug\net10.0\BankApp.AssemblyInfo.cs
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\obj\Debug\net10.0\BankApp.csproj.CoreCompileInputs.cache
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\obj\Debug\net10.0\BankApp.dll
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\obj\Debug\net10.0\refint\BankApp.dll
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\obj\Debug\net10.0\BankApp.pdb
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\obj\Debug\net10.0\BankApp.genruntimeconfig.cache
+C:\Users\Syadam\Documents\arsitektur keamanan bank\BankApp\obj\Debug\net10.0\ref\BankApp.dll
